@@ -114,7 +114,7 @@
         "Axeltryck"
     ],
     "dogru_index": 1,
-    "aciklama": "Tilläggstavlan under hastighetsskylten är T5 Totalvikt. Den anger att märket gäller fordon med en totalvikt som överstiger det angivna värdet, här 7 ton. Totalvikt är fordonets högsta tillåtna vikt enligt registreringsbeviset och är alltså fast för fordonet. Bruttovikt är i stället den vikt fordonet har vid ett visst tillfälle, med last, passagerare och bränsle, och anges på förbudsmärkena C20 och C21 (en röd ring med vikten inuti), inte på en gul tilläggstavla."
+    "aciklama": "Tilläggstavlan under hastighetsskylten är T5 Totalvikt, Den anger att märket gäller fordon med en totalvikt som överstiger det angivna värdet, här 7 ton. Totalvikt är fordonets högsta tillåtna vikt enligt registreringsbeviset och är alltså fast för fordonet. Bruttovikt är i stället den vikt fordonet har vid ett visst tillfälle, med last, passagerare och bränsle, och anges på förbudsmärkena C20 och C21 (en röd ring med vikten inuti), inte på en gul tilläggstavla."
 },
     {
         "id": 10,
